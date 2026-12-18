@@ -15,6 +15,6 @@ TypeScript · Node.js · Python · Go · React · PHP/Laravel · PostgreSQL · M
 
 ## Connect
 
-[bitsentry.xyz](https://bitsentry.xyz) · [LinkedIn](https://www.linkedin.com/in/andradefs/) · [X](https://twitter.com/andradefs_11)
+[bitsentry.xyz](https://bitsentry.xyz) · [LinkedIn](https://www.linkedin.com/in/andradefs/) · [X](https://x.com/bitsentry)
 
 ⚡ Fun fact: tabs over spaces
